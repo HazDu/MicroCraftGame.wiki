@@ -1,4 +1,6 @@
-# Test
+## Introduction
 Modding is not implemented yet, but stay tuned!
 
-## Test2
+## How to make a Mod
+
+### File Structure
