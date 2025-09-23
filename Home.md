@@ -1,1 +1,1 @@
- Welcome to the MicroCraftGame wiki!
+ # Welcome to the MicroCraftGame wiki!
