@@ -154,6 +154,16 @@ This function takes a string and performs font.render() and surface.blit automat
 |x_align|This says how the text is horizontally aligned to the x value. (Can be: `<"L">` `<"M">` `<"R">`)|
 |y_align|This says how the text is vertically aligned to the y value. (Can be: `<"T">` `<"M">` `<"B">`)|
 
+### render_blocks()
+You can give this function a chunk and an array of block coordinates, and it renders these blocks in the given chunk new.  
+**SYNTAX:** render_blocks(changed_blocks, chunk)
+|Argument|Description|
+|-|-|
+|changed_blocks|This is an array that contains all changed block coordinates. It could look like this: `<[[0, 1], [3, 4], [5, 0]]>` Yo can also insert `<0>` here, to render the whole chunk, but this is not recommended, because it causes a huge lag spike! For that, you should rather use chunk_add_render_queue()|
+|chunk|In here you put the chunk in which the render should be. (There are 9 chunks [0, 1, 2, 3, 4, 5, 6, 7, 8] The chunk in which the player is, is 4, the top left is 0, the top right is 2 and the bottom right is 8. You should know all other chunk indexes from this context) |
+
+###
+
 ## Useful Variables
 These variables are declared in the main function, so if you reference them in the init.py you can just write, for example: my_value = variable, but in any other script you need to do it like this: my_value = main.variable
 
