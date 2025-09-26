@@ -11,6 +11,7 @@ ModName.zip
 ├ [icon.png](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#iconpng)  
 └ scripts  
 &nbsp;&nbsp;&nbsp;├ init.py  
+&nbsp;&nbsp;&nbsp;├ load.py  
 &nbsp;&nbsp;&nbsp;├ main_loop.py  
 &nbsp;&nbsp;&nbsp;├ game_loop.py  
 &nbsp;&nbsp;&nbsp;└ ui.py  
@@ -26,4 +27,27 @@ The info.json file is a file that contains some infos about the mod. It **always
 }
 
 ### icon.png
-The icon is the **only** optional part of the mod. It can be in any resolution, but it has to be a .png! In the end, the game itself scales it at 128 x 128 px, so that resolution will work the best.
+The icon can be in any resolution, but it has to be a .png! In the end, the game itself scales it at 128 x 128 px, so that resolution will work the best.
+
+### scripts
+Currently, there are 5 scripts:  
+init.py  
+load.py  
+main_loop.py  
+game_loop.py  
+ui.py
+
+### init.py
+This script ** runs once** every time the game starts. It's useful for initializing variables and showing console messages like: "Your game started with the mod MODNAME loaded!"
+
+### load.py
+This script **runs once** if you load the mod in the mod menu. It's like a backup for init.py because init.py would obviously not run until you restart the game. You can use mod_init_trigger() if you already have an init.py file but don't want to paste the code. But of course you can use it for other stuff too. 
+
+### main_loop.py
+This script **runs every frame** during the program's runtime.
+
+### game_loop.py
+This script **runs every frame** you're actually playing in a world.
+
+### ui.py
+This script is basically the same as game_loop.py, but it runs **after** everything else, which is crucial for making UI elements.
