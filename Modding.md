@@ -10,7 +10,7 @@ ModName.zip
 ├ [info.json](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#infojson)  
 ├ [icon.png](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#iconpng)  
 └ scripts  
-&nbsp;&nbsp;&nbsp;├ init.py  
+&nbsp;&nbsp;&nbsp;├ [init.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#initpy)  
 &nbsp;&nbsp;&nbsp;├ load.py  
 &nbsp;&nbsp;&nbsp;├ main_loop.py  
 &nbsp;&nbsp;&nbsp;├ game_loop.py  
