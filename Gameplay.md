@@ -1,0 +1,1 @@
+You can place/break blocks and explode tnt.
