@@ -123,10 +123,36 @@ if button(x, y, width, height, image, hover, text, surface, events, x_align, y_a
 |image|This argument sets the texture of the button so it could be something like: pygame.image.load("assets/button.png")|
 |hover|This argument is an RGBA value, that defines with which color and strength the button is tinted while hovering.|
 |text|Here you set the text of the button. (Or just `<0>` for no text)|
-|surface|The surface on which the button gets drawn on. (Most likely `<main.surface>`)|
-|||
-|||
-|||
+|surface|The surface on which the button gets drawn on. (For modders most likely `<main.surface>`)|
+|events|This needs the event variable of the main loop. (For modders this is `<main.EVENTS>`)|
+|x_align|This says how the button is horizontally aligned to the x value. (Can be: `<"L">` `<"M">` `<"R">`)|
+|y_align|This says how the button is vertically aligned to the y value. (Can be: `<"T">` `<"M">` `<"B">`)|
+
+**RETURNS:** `<bool>` If the button is pressed
+
+### background_fill_texture()
+This function fills your background with tiles of a given image.  
+**SYNTAX:** background_fill_texture(image, scale, surface)
+|Argument|Description|
+|-|-|
+|image|This is the texture thats used to fill the background, its something like this: pygame.image.load("assets/background.png")|
+|scale|This sets the scale of the image tiles. 1 is default scale.|
+|surface|The surface the tiles get drawn on.|
+
+### text_render_multiline()
+This function takes a string and performs font.render() and surface.blit automatically. It also has the ability to render multi line strings, aka strings with `<\n>` in them.  
+**SYNTAX:** text_render_multiline(x, y, font, text, antialiasing, color, surface, x_align, y_align)  
+|Argument|Description|
+|-|-|
+|x|X position|
+|y|Y position|
+|font|The font to render the text with. (For modders most likely `<main.main_font>`)|
+|text|The text to render. For example: f"Health:\n{var_health}"|
+|antialiasing|If antialiasing should be applied to the render. `<True>` `<False>`|
+|color|Text color|
+|surface|The surface the text gets drawn on. (For modders most likely `<main.surface>`)|
+|x_align|This says how the text is horizontally aligned to the x value. (Can be: `<"L">` `<"M">` `<"R">`)|
+|y_align|This says how the text is vertically aligned to the y value. (Can be: `<"T">` `<"M">` `<"B">`)|
 
 ## Useful Variables
 These variables are declared in the main function, so if you reference them in the init.py you can just write, for example: my_value = variable, but in any other script you need to do it like this: my_value = main.variable
