@@ -1,5 +1,5 @@
 # Introduction
-Modding is not implemented yet, but stay tuned!
+YES, it's possible! You can mod this game. Of course, you need to know the basics of python, but apart from that, you'll find everything you need to make a cool mod right on this page. And if you can't find something here, well the whole thing is open source, you'll probably find your answer in the source code.
 
 # How to make a Mod
 
