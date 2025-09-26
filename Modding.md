@@ -159,10 +159,46 @@ You can give this function a chunk and an array of block coordinates, and it ren
 **SYNTAX:** render_blocks(changed_blocks, chunk)
 |Argument|Description|
 |-|-|
-|changed_blocks|This is an array that contains all changed block coordinates. It could look like this: `<[[0, 1], [3, 4], [5, 0]]>` Yo can also insert `<0>` here, to render the whole chunk, but this is not recommended, because it causes a huge lag spike! For that, you should rather use chunk_add_render_queue()|
+|changed_blocks|This is an array that contains all changed block coordinates. It could look like this: `<[[0, 1], [3, 4], [5, 0]]>` Yo can also insert `<0>` here, to render the whole chunk, but this is not recommended, because it causes a huge lag spike! For that, you should rather use chunk_add_render_queue().|
 |chunk|In here you put the chunk in which the render should be. (There are 9 chunks [0, 1, 2, 3, 4, 5, 6, 7, 8] The chunk in which the player is, is 4, the top left is 0, the top right is 2 and the bottom right is 8. You should know all other chunk indexes from this context) |
 
-###
+### render_chunk_clear()
+This function renders a specified chunk completely invisible.  
+**SYNTAX:** render_chunk_clear(chunk)
+|Argument|Description|
+|-|-|
+|chunk|In here you put the chunk, that should be rendered clear. (There are 9 chunks [0, 1, 2, 3, 4, 5, 6, 7, 8] The chunk in which the player is, is 4, the top left is 0, the top right is 2 and the bottom right is 8. You should know all other chunk indexes from this context) |
+
+### chunk_add_render_queue()
+This function is used to render a whole chunk, not just a few blocks. 🛈 - It takes roughly 5 seconds to render one chunk.  
+**SYNTAX:** chunk_add_render_queue(chunk)
+|Argument|Description|
+|-|-|
+|chunk|In here you put the chunk, that should be rendered. (There are 9 chunks [0, 1, 2, 3, 4, 5, 6, 7, 8] The chunk in which the player is, is 4, the top left is 0, the top right is 2 and the bottom right is 8. You should know all other chunk indexes from this context) |
+
+### mouse_get_chunk()
+this function gives you a value (`0 - 8`), that defines, in which of the 9 main chunks the mouse currently is.  
+**SYNTAX:** var = mouse_get_chunk()  
+**RETURNS:** `<int>` The chunk in which the mouse is.
+
+### get_chunk_from_coordinates()
+Since thre are 2 ways the 9 main chunks are referenced there needs to be converion. This function takes chunk coodinates and converts them into a chunk index. 🛈 - This function only works proprely with these coordinates: `[[-1, -1], [-1, 0], [-1, 1], [0, -1], [0, 0], [0, 1], [1, -1], [1, 0], [1, 1]]`  
+**SYNTAX:** get_chunk_from_coordinates(x, y)
+|Argument|Description|
+|-|-|
+|x|The x coordinate of the chunk|
+|x|The y coordinate of the chunk|
+
+**RETURNS:** `<int>` Index of the chunk
+
+### get_coordinates_from_chunk()
+Since thre are 2 ways the 9 main chunks are referenced there needs to be converion. This function takes a chunk index and converts them into chunk coordinates. 🛈 - This function only works proprely with these indexes: `[0, 1, 2, 3, 4, 5, 6, 7, 8]`  
+**SYNTAX:** get_chunk_from_coordinates(chunk)
+|Argument|Description|
+|-|-|
+|chunk|The chunk index of the chunk|
+
+**RETURNS:** `<array>` Coordinates of the chunk
 
 ## Useful Variables
 These variables are declared in the main function, so if you reference them in the init.py you can just write, for example: my_value = variable, but in any other script you need to do it like this: my_value = main.variable
