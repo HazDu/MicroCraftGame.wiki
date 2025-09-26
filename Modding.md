@@ -51,3 +51,47 @@ This script **runs every frame** you're actually playing in a world.
 
 ### ui.py
 This script is basically the same as game_loop.py, but it runs **after** everything else, which is crucial for making UI elements.
+
+## Useful Variables
+These variables are declared in the main function, so if you reference them in the init.py you can just write, for example: my_value = variable, but in any other script you need to do it like this: my_value = main.variable
+
+Paths:
+[GAMEPATH]
+[MODPATH]
+
+Surfaces:
+[surface]
+[block_surface]
+
+Important stuff:
+[block_data]
+[loaded_chunks]
+[OX]
+[OY]
+[current_scene]
+[selected_block]
+[chunk_render_queue]
+
+Images:
+[logo]
+[trashbin]
+[explorer]
+[def_img]
+[img_mod_loaded]
+[img_mod_unloaded]
+
+Cursors:
+[cur]
+[cur_square]
+[cur_hammer]
+[cur_pointer]
+[cur_star]
+[cur_circle]
+[cur_loading]
+
+Other:
+[main_font]
+
+
+
+## Useful Functions
