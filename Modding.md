@@ -52,6 +52,24 @@ This script **runs every frame** you're actually playing in a world.
 ### ui.py
 This script is basically the same as game_loop.py, but it runs **after** everything else, which is crucial for making UI elements.
 
+## Useful Functions
+The game also has some built-in functions, which are pretty handy, so I'm also listing them here:
+
+[mod_init_trigger()]  
+[clamp()]  
+[point_distance()]  
+[tint_image()]  
+[button()]  
+[background_fill_texture()]  
+[text_render_multiline()]  
+[render_blocks()]  
+[render_chunk_clear()]  
+[chunk_add_render_queue()]  
+[mouse_get_chunk()]  
+[get_chunk_from_coordinates()]  
+[get_coordinates_from_chunk()]  
+
+
 ## Useful Variables
 These variables are declared in the main function, so if you reference them in the init.py you can just write, for example: my_value = variable, but in any other script you need to do it like this: my_value = main.variable
 
@@ -91,13 +109,3 @@ Cursors:
 
 Other:  
 [main_font]  
-
-
-
-## Useful Functions
-The game also has some built-in functions, which are pretty handy, so I'm also listing them here:
-
-[mod_init_trigger()]  
-[clamp()]  
-[point_distance()]  
-[tint_image()]
