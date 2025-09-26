@@ -69,6 +69,22 @@ The game also has some built-in functions, which are pretty handy, so I'm also l
 [get_chunk_from_coordinates()]  
 [get_coordinates_from_chunk()]  
 
+### mod_init_trigger()
+This function is designed to go into the [load.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#loadpy) file. It basically just runs the [init.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#initpy) file.  
+Syntax: mod_init_trigger(init_path)  
+|Argument|Description|
+|-|-|
+|init_path|Here you need the path to your init.py file. **If you're using this function in load.py you just need to put <mod> inside the brackets!**|  
+
+### clamp()
+It's just the classic clamp function because I hate to write min(max()).
+Syntax: clamp(value, min, max)
+|Argument|Description|
+|-|-|
+|value|The value to clamp|
+|min|The minimum output|
+|max|The maximum output|
+**RETURNS:** clamped value
 
 ## Useful Variables
 These variables are declared in the main function, so if you reference them in the init.py you can just write, for example: my_value = variable, but in any other script you need to do it like this: my_value = main.variable
