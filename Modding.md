@@ -11,10 +11,10 @@ ModName.zip
 ├ [icon.png](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#iconpng)  
 └ scripts  
 &nbsp;&nbsp;&nbsp;├ [init.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#initpy)  
-&nbsp;&nbsp;&nbsp;├ load.py  
-&nbsp;&nbsp;&nbsp;├ main_loop.py  
-&nbsp;&nbsp;&nbsp;├ game_loop.py  
-&nbsp;&nbsp;&nbsp;└ ui.py  
+&nbsp;&nbsp;&nbsp;├ [load.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#loadpy)  
+&nbsp;&nbsp;&nbsp;├ [main_loop.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#main_looppy)  
+&nbsp;&nbsp;&nbsp;├ [game_loop.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#game_looppy)  
+&nbsp;&nbsp;&nbsp;└ [ui.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#uipy)  
 
 ### info.json
 The info.json file is a file that contains some infos about the mod. It **always** needs to be structured like this:  
@@ -31,11 +31,11 @@ The icon can be in any resolution, but it has to be a .png! In the end, the game
 
 ### scripts
 Currently, there are 5 scripts:  
-init.py  
-load.py  
-main_loop.py  
-game_loop.py  
-ui.py
+[init.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#initpy)  
+[load.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#loadpy)  
+[main_loop.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#main_looppy)  
+[game_loop.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#game_looppy)  
+[ui.py](https://github.com/HazDu/MicroCraftGame/wiki/Modding/#uipy)  
 
 ### init.py
 This script ** runs once** every time the game starts. It's useful for initializing variables and showing console messages like: "Your game started with the mod MODNAME loaded!"
